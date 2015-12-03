@@ -1,0 +1,1 @@
+Aqui dejamos el enlace para visualizar el documento de los requisitos de nuestro proyecto principal, GestaBox: [Analisis de requisitos](https://drive.google.com/file/d/0B8bB4UHLQzwCM1M4bGtBWXVqcVk/view?usp=sharing)
