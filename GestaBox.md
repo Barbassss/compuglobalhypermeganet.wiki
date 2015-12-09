@@ -15,3 +15,6 @@ https://drive.google.com/file/d/0BzPOnKFhBHRGNThwQzRqS3NyY00/view?usp=sharing
 
 Plan de configuración (CM):
 https://drive.google.com/file/d/0BzPOnKFhBHRGeDdPb0JhcUMwOEE/view?usp=sharing
+
+Diagrama de clases de diseño:
+https://drive.google.com/file/d/0BzPOnKFhBHRGMjdIRnRrMGVwa2M/view?usp=sharing
