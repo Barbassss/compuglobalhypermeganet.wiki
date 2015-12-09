@@ -1,5 +1,9 @@
 ¡Bienvenido a la wiki del proyecto GestaBox!
 
+Actas de reunión: https://github.com/Barbassss/compuglobalhypermeganet/wiki/Actas-de-Reuni%C3%B3n
+
+----------------------------------------------------------------------------------------------------
+
 Especificación de Requisitos (ERS):
 https://drive.google.com/file/d/0BzPOnKFhBHRGd0lIelJzVmxfNFU/view?usp=sharing
 
